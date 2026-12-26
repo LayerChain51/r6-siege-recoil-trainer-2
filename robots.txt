@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://layerchain51.github.io/r6-siege-recoil-trainer-2/sitemap.xml
